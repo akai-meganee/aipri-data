@@ -46995,6 +46995,58 @@
     "item_img1": "https://aipri.jp/verse/item/img/oa5/Item_ID33983.webp"
   },
   {
+    "chapter": "おねがい ５だん",
+    "id": "OA5-232",
+    "name": "とんがりぼうしまほうつかいネイビー",
+    "coordi_img": "https://aipri.jp/verse/item/img/oa5/OA5-232.webp",
+    "brandname": "",
+    "brand_img": "",
+    "rarity": "4",
+    "rarity_img": "https://aipri.jp/verse/item/img/icn_star4.webp",
+    "category": "トップス",
+    "point": 380,
+    "item_img1": "https://aipri.jp/verse/item/img/oa5/Item_ID34044.webp"
+  },
+  {
+    "chapter": "おねがい ５だん",
+    "id": "OA5-233",
+    "name": "とんがりぼうしまほうつかいネイビー",
+    "coordi_img": "https://aipri.jp/verse/item/img/oa5/OA5-232.webp",
+    "brandname": "",
+    "brand_img": "",
+    "rarity": "4",
+    "rarity_img": "https://aipri.jp/verse/item/img/icn_star4.webp",
+    "category": "ボトムス",
+    "point": 380,
+    "item_img1": "https://aipri.jp/verse/item/img/oa5/Item_ID34045.webp"
+  },
+  {
+    "chapter": "おねがい ５だん",
+    "id": "OA5-234",
+    "name": "とんがりぼうしまほうつかいネイビー",
+    "coordi_img": "https://aipri.jp/verse/item/img/oa5/OA5-232.webp",
+    "brandname": "",
+    "brand_img": "",
+    "rarity": "4",
+    "rarity_img": "https://aipri.jp/verse/item/img/icn_star4.webp",
+    "category": "シューズ",
+    "point": 400,
+    "item_img1": "https://aipri.jp/verse/item/img/oa5/Item_ID34046.webp"
+  },
+  {
+    "chapter": "おねがい ５だん",
+    "id": "OA5-235",
+    "name": "とんがりぼうしまほうつかいネイビー",
+    "coordi_img": "https://aipri.jp/verse/item/img/oa5/OA5-232.webp",
+    "brandname": "",
+    "brand_img": "",
+    "rarity": "4",
+    "rarity_img": "https://aipri.jp/verse/item/img/icn_star4.webp",
+    "category": "アクセ",
+    "point": 400,
+    "item_img1": "https://aipri.jp/verse/item/img/oa5/Item_ID34047.webp"
+  },
+  {
     "chapter": "おねがい １だん",
     "id": "OAF1-001-1",
     "name": "マジカルミラクル",
